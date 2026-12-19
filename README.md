@@ -1,5 +1,6 @@
 
 
+
 <div align="center">
 
 <img src="https://github.com/rickjordan20/rickjordan20/blob/main/Capa%20Oficial%20Linkedln%20-%20Rickson%20Jordan.png" width="100%" alt="Banner Rickson Jordan"/>
@@ -39,6 +40,7 @@ Também venho ampliando meus estudos e projetos em **Inteligência Artificial, A
 ## 🎯 Atualmente
 
 ```text
+🎮 WEB-Academy  Plataforma gamificada de aprendizagem da UC7
 🐶 Vagupi      Plataforma inteligente de oportunidades profissionais
 ✝️ Confiteri   Plataforma de apoio ao exame de consciência
 🧪 QA Academy  Ambiente educacional para Qualidade de Software
@@ -55,7 +57,7 @@ Também venho ampliando meus estudos e projetos em **Inteligência Artificial, A
 
 **Desenvolvimento**
 
-<img src="https://skillicons.dev/icons?i=python,js,html,css,react,nextjs,nodejs" alt="Tecnologias de desenvolvimento">
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,nodejs" alt="Tecnologias de desenvolvimento">
 
 **Banco de Dados & Backend**
 
