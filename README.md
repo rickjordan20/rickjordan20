@@ -1,4 +1,5 @@
 
+
 <div align="center">
 
 <img src="https://github.com/rickjordan20/rickjordan20/blob/main/Capa%20Oficial%20Linkedln%20-%20Rickson%20Jordan.png" width="100%" alt="Banner Rickson Jordan"/>
@@ -103,6 +104,55 @@ A plataforma permite organizar missões, equipes, avaliações formativas, indic
 **Principais recursos:** planejamento de testes • cenários e casos de teste • central de bugs • automação • regressão e reteste • métricas e cobertura • usabilidade • avaliação por indicadores • reavaliação • recuperação • XP • gamificação • relatórios • trabalho em equipe.
 
 **Áreas:** `QA` • `Testes de Software` • `Desenvolvimento Web` • `Educação` • `Gamificação`
+
+---
+
+### 🎮 WEB-Academy — Aprendizagem gamificada de Desenvolvimento Web
+
+Plataforma de aprendizagem criada para a **UC7 — Desenvolver aplicações web**, do curso Técnico em Desenvolvimento de Sistemas. Os estudantes avançam por fases e missões, desenvolvem projetos em guildas, acumulam XP e conquistas e acompanham suas competências por indicador — com avaliação, apresentação e recuperação dentro da própria plataforma.
+
+**Principais recursos:** missões guiadas e projetos • XP e conquistas • guildas e ranking • avaliação por indicadores • feedback individual • apresentação e recuperação • painel do instrutor • testes automatizados.
+
+**Stack:** `HTML` • `CSS` • `JavaScript` • `Supabase` • `Vercel`
+
+<a href="https://web-academy-eight.vercel.app"><img src="https://img.shields.io/badge/Acessar-WEB--Academy-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Acessar WEB-Academy"></a>
+
+---
+
+### 🎓 Projeto EduTech — Plataforma de cursos construída com a turma
+
+Projeto guiado desenvolvido com a turma do curso Técnico em Desenvolvimento de Sistemas do Senac Sobradinho — Polo Planaltina/DF: uma plataforma de cursos completa, do front-end ao banco de dados, que os próprios estudantes constroem ao longo da UC7. Acompanha o **Manual EduTech**, guia interativo de finalização do projeto.
+
+**Principais recursos:** páginas e interfaces responsivas • servidor Node.js/Express • banco MySQL • cadastro e login com sessão • contato gravando no banco • manual passo a passo para os estudantes.
+
+**Stack:** `HTML` • `CSS` • `JavaScript` • `Node.js` • `Express` • `MySQL`
+
+<a href="https://github.com/rickjordan20/ProjetoEduTech"><img src="https://img.shields.io/badge/GitHub-Projeto%20EduTech-181717?style=flat-square&logo=github&logoColor=white" alt="Projeto EduTech"></a> <a href="https://github.com/rickjordan20/Manual-EduTech"><img src="https://img.shields.io/badge/GitHub-Manual%20EduTech-181717?style=flat-square&logo=github&logoColor=white" alt="Manual EduTech"></a>
+
+---
+
+### 📱 APK Lab — Do código ao Android
+
+Manual interativo que leva o estudante da primeira linha de comando até o **aplicativo instalado no celular**: jornada prática e passo a passo para gerar o primeiro APK de um projeto React Native com Expo e EAS Build.
+
+**Principais recursos:** roteiro completo de build • exemplos com PowerShell no Windows • checkpoints de verificação • linguagem acessível para iniciantes.
+
+**Áreas:** `React Native` • `Expo` • `EAS Build` • `Android` • `Educação`
+
+<a href="https://github.com/rickjordan20/APK-Lab"><img src="https://img.shields.io/badge/GitHub-APK%20Lab-181717?style=flat-square&logo=github&logoColor=white" alt="APK Lab"></a>
+
+---
+
+## 📚 Também no portfólio
+
+- **[TechEduca Mobile](https://github.com/rickjordan20/Projeto-Mobile)** — aplicativo da plataforma educacional em React Native/Expo, conectado a servidor Node.js e MySQL.
+- **[Clínica Vida e Saúde](https://github.com/rickjordan20/Projeto-Clinica-Vida-Sa-de)** — sistema em Python desenvolvido com turma do Técnico em Desenvolvimento de Sistemas.
+- **[BlackBerry em Produção](https://github.com/rickjordan20/BLACKBERRY-EM-PRODU-O)** — atividade gamificada da UC9 sobre manutenção de software, inspirada no filme BlackBerry (2023).
+- **[Café Central](https://github.com/rickjordan20/cafe-central)** — sistema didático de suporte e chamados da UC11, com defeitos intencionais para diagnóstico dos estudantes.
+- **[Guia de Teste de Carga](https://github.com/rickjordan20/Guia-de-Teste-de-Carga)** e **[Teste de Carga em Formulários com k6](https://github.com/rickjordan20/Guia-de-Teste-de-Carga-em-Formularios)** — materiais práticos de testes de desempenho.
+- **[Revisão Final da UC6](https://github.com/rickjordan20/Revisao-Final-da-UC6-Banco-de-Dados)** — revisão interativa de banco de dados com relatório individual.
+
+Além dos projetos públicos, mantenho em uso com turmas a **Central de Suporte da UC11** — portal educacional com aulas, atividades e autoavaliações de operações de suporte ao usuário (acesso restrito aos estudantes).
 
 ---
 
