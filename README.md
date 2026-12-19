@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://github.com/rickjordan20/rickjordan20/blob/main/Capa%20Oficial%20Linkedln%20-%20Rickson%20Jordan.png" width="100%" alt="Banner Rickson Jordan"/>
@@ -77,7 +78,7 @@ Plataforma desenvolvida para tornar a busca por oportunidades profissionais mais
 
 **Stack:** `Next.js` • `React` • `Node.js` • `PostgreSQL` • `Supabase` • `APIs` • `IA`
 
-<a href="https://github.com/rickjordan20/Vagupi"><img src="https://img.shields.io/badge/GitHub-Ver%20Vagupi-181717?style=flat-square&logo=github&logoColor=white" alt="Ver Vagupi"></a>
+<img src="https://img.shields.io/badge/Projeto-em%20desenvolvimento-6B7280?style=flat-square" alt="Projeto em desenvolvimento">
 
 ---
 
@@ -89,7 +90,7 @@ Plataforma web criada para auxiliar no **exame de consciência e preparação pe
 
 **Stack:** `HTML` • `CSS` • `JavaScript` • `Supabase` • `Vercel`
 
-<a href="https://www.confiteri.com.br"><img src="https://img.shields.io/badge/Acessar-Confiteri-4A5568?style=flat-square&logo=googlechrome&logoColor=white" alt="Acessar Confiteri"></a> <a href="https://github.com/rickjordan20/confiteri"><img src="https://img.shields.io/badge/GitHub-Ver%20código-181717?style=flat-square&logo=github&logoColor=white" alt="Código Confiteri"></a>
+<a href="https://www.confiteri.com.br"><img src="https://img.shields.io/badge/Acessar-Confiteri-4A5568?style=flat-square&logo=googlechrome&logoColor=white" alt="Acessar Confiteri"></a>
 
 ---
 
