@@ -2,6 +2,7 @@
 
 
 
+
 <div align="center">
 
 <img src="https://github.com/rickjordan20/rickjordan20/blob/main/Capa%20Oficial%20Linkedln%20-%20Rickson%20Jordan.png" width="100%" alt="Banner Rickson Jordan"/>
@@ -74,42 +75,6 @@ Também venho ampliando meus estudos e projetos em **Inteligência Artificial, A
 
 ## 🚀 Projetos em destaque
 
-### 🐶 Vagupi — Radar inteligente de oportunidades profissionais
-
-Plataforma desenvolvida para tornar a busca por oportunidades profissionais mais **organizada, personalizada e inteligente**, combinando processamento próprio, regras de compatibilidade e recursos opcionais de Inteligência Artificial.
-
-**Principais recursos:** autenticação e login social • perfil profissional • processamento de currículo • busca em múltiplas fontes • matching candidato × vaga • acompanhamento de candidaturas • análises com IA • segurança e controle de acesso • integrações com APIs.
-
-**Stack:** `Next.js` • `React` • `Node.js` • `PostgreSQL` • `Supabase` • `APIs` • `IA`
-
-<img src="https://img.shields.io/badge/Projeto-em%20desenvolvimento-6B7280?style=flat-square" alt="Projeto em desenvolvimento">
-
----
-
-### ✝️ Confiteri — Exame de consciência e preparação para a Confissão
-
-Plataforma web criada para auxiliar no **exame de consciência e preparação pessoal para o Sacramento da Reconciliação**, com foco em privacidade, simplicidade, acessibilidade e formação catequética.
-
-**Principais recursos:** exame interativo • roteiros catequéticos • revisão de dúvidas • roteiro personalizado • Modo Confissão • PDF e impressão • armazenamento somente na sessão • meditação • conteúdo formativo • métricas agregadas • tema claro/escuro • interface responsiva.
-
-**Stack:** `HTML` • `CSS` • `JavaScript` • `Supabase` • `Vercel`
-
-<a href="https://www.confiteri.com.br"><img src="https://img.shields.io/badge/Acessar-Confiteri-4A5568?style=flat-square&logo=googlechrome&logoColor=white" alt="Acessar Confiteri"></a>
-
----
-
-### 🧪 QA Academy — Qualidade de Software na prática
-
-Ambiente educacional criado para aproximar o ensino de **Qualidade e Testes de Software** das práticas encontradas em projetos reais.
-
-A plataforma permite organizar missões, equipes, avaliações formativas, indicadores de aprendizagem, reavaliações, recuperação e evolução dos estudantes.
-
-**Principais recursos:** planejamento de testes • cenários e casos de teste • central de bugs • automação • regressão e reteste • métricas e cobertura • usabilidade • avaliação por indicadores • reavaliação • recuperação • XP • gamificação • relatórios • trabalho em equipe.
-
-**Áreas:** `QA` • `Testes de Software` • `Desenvolvimento Web` • `Educação` • `Gamificação`
-
----
-
 ### 🎮 WEB-Academy — Aprendizagem gamificada de Desenvolvimento Web
 
 Plataforma de aprendizagem criada para a **UC7 — Desenvolver aplicações web**, do curso Técnico em Desenvolvimento de Sistemas. Os estudantes avançam por fases e missões, desenvolvem projetos em guildas, acumulam XP e conquistas e acompanham suas competências por indicador — com avaliação, apresentação e recuperação dentro da própria plataforma.
@@ -143,6 +108,44 @@ Manual interativo que leva o estudante da primeira linha de comando até o **apl
 **Áreas:** `React Native` • `Expo` • `EAS Build` • `Android` • `Educação`
 
 <a href="https://rickjordan20.github.io/manual-apk-lab/"><img src="https://img.shields.io/badge/Acessar-APK%20Lab-0F766E?style=flat-square&logo=googlechrome&logoColor=white" alt="Acessar APK Lab"></a> <a href="https://github.com/rickjordan20/manual-apk-lab"><img src="https://img.shields.io/badge/GitHub-APK%20Lab-181717?style=flat-square&logo=github&logoColor=white" alt="APK Lab"></a>
+
+---
+
+### ✝️ Confiteri — Exame de consciência e preparação para a Confissão
+
+Plataforma web criada para auxiliar no **exame de consciência e preparação pessoal para o Sacramento da Reconciliação**, com foco em privacidade, simplicidade, acessibilidade e formação catequética.
+
+**Principais recursos:** exame interativo • roteiros catequéticos • revisão de dúvidas • roteiro personalizado • Modo Confissão • PDF e impressão • armazenamento somente na sessão • meditação • conteúdo formativo • métricas agregadas • tema claro/escuro • interface responsiva.
+
+**Stack:** `HTML` • `CSS` • `JavaScript` • `Supabase` • `Vercel`
+
+<a href="https://www.confiteri.com.br"><img src="https://img.shields.io/badge/Acessar-Confiteri-4A5568?style=flat-square&logo=googlechrome&logoColor=white" alt="Acessar Confiteri"></a>
+
+---
+
+### 🧪 QA Academy — Qualidade de Software na prática
+
+Ambiente educacional criado para aproximar o ensino de **Qualidade e Testes de Software** das práticas encontradas em projetos reais.
+
+A plataforma permite organizar missões, equipes, avaliações formativas, indicadores de aprendizagem, reavaliações, recuperação e evolução dos estudantes.
+
+**Principais recursos:** planejamento de testes • cenários e casos de teste • central de bugs • automação • regressão e reteste • métricas e cobertura • usabilidade • avaliação por indicadores • reavaliação • recuperação • XP • gamificação • relatórios • trabalho em equipe.
+
+**Áreas:** `QA` • `Testes de Software` • `Desenvolvimento Web` • `Educação` • `Gamificação`
+
+<img src="https://img.shields.io/badge/Plataforma-em%20uso%20com%20turmas-6B7280?style=flat-square" alt="Plataforma em uso com turmas">
+
+---
+
+### 🐶 Vagupi — Radar inteligente de oportunidades profissionais
+
+Plataforma desenvolvida para tornar a busca por oportunidades profissionais mais **organizada, personalizada e inteligente**, combinando processamento próprio, regras de compatibilidade e recursos opcionais de Inteligência Artificial.
+
+**Principais recursos:** autenticação e login social • perfil profissional • processamento de currículo • busca em múltiplas fontes • matching candidato × vaga • acompanhamento de candidaturas • análises com IA • segurança e controle de acesso • integrações com APIs.
+
+**Stack:** `Next.js` • `React` • `Node.js` • `PostgreSQL` • `Supabase` • `APIs` • `IA`
+
+<img src="https://img.shields.io/badge/Projeto-em%20desenvolvimento-6B7280?style=flat-square" alt="Projeto em desenvolvimento">
 
 ---
 
